@@ -1,0 +1,27 @@
+# 药品效期调拨优化系统配置
+
+# 风险阈值（天）
+threshold_days: 30
+
+# 紧急阈值（天）
+critical_days: 7
+
+# 默认输出格式
+output_format: console  # console 或 html
+
+# 随机种子
+random_seed: 42
+
+# 数据路径
+data_dir: data
+output_dir: output
+
+# 科室列表
+departments:
+  - 内科
+  - 外科
+  - 儿科
+  - 妇科
+  - 急诊科
+  - ICU
+  - 肿瘤科
